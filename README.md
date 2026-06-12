@@ -1,4 +1,3 @@
-
 # BiblioDesk - Sistema de Gestión de Biblioteca
 
 ## Descripción
@@ -13,6 +12,9 @@ Desarrollar una aplicación de escritorio funcional que automatice el proceso de
 - NetBeans (entorno de desarrollo)
 - MySQL (base de datos)
 - Draw.io (diagramas)
+
+## Integrantes
+- Jose Adonys Fernanadez
 
 ## Estado inicial del proyecto
 El proyecto se encuentra en su fase inicial. Por ahora se está definiendo la estructura del repositorio, los requerimientos funcionales y la planificación de tareas mediante GitHub Projects.
